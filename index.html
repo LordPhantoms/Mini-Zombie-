@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#111a2c"><title>MINI ZOMBIE</title><link rel="manifest" href="manifest.json"><link rel="stylesheet" href="style.css">
+</head><body><main id="app">
+<canvas id="game"></canvas>
+<header id="hud" class="hide"><div class="top"><span>🌊 موج <b id="wave">1</b></span><span>🪙 <b id="coins">0</b></span><span>⭐ <b id="score">0</b></span><button id="pause">Ⅱ</button></div><div class="hp"><i id="hpbar"></i></div><small>❤️ <b id="hp">100</b></small><div id="toast"></div></header>
+<div id="joy" class="hide"><i id="knob"></i></div><div id="auto" class="hide">✨ گوی نور خودکار</div>
+<section id="menu" class="panel"><div class="brand">MINI <strong>ZOMBIE</strong></div><img class="hero" src="assets/hero_scout.svg"><h1 id="headline">قهرمان کوچولو، آماده‌ای؟</h1><p id="subtitle">موج زامبی‌ها نزدیکه! با گوی‌های جادویی نور از خودت محافظت کن، سکه جمع کن و قوی‌تر شو.</p><div class="stats"><span>🏆 رکورد <b id="best">0</b></span><span>🪙 سکه <b id="bank">0</b></span></div><button id="play" class="primary">شروع ماجراجویی 🚀</button><div class="buttons"><button id="heroes">قهرمان‌ها 🧑‍🚀</button><button id="shop">ارتقاها ✨</button><button id="missions">ماموریت‌ها 📜</button><button id="settings">تنظیمات ⚙️</button></div><small class="hint">حرکت با شستی پایینِ چپ • دفع خودکار با گوی نور</small></section>
+<section id="sub" class="panel hide"><h2 id="sub-title">قهرمان‌ها</h2><div id="sub-content"></div><button id="back" class="secondary">بازگشت</button></section>
+<section id="pause-panel" class="panel hide"><h2>بازی متوقف شد</h2><button id="resume" class="primary">ادامه</button><button id="home" class="secondary">بازگشت به منو</button></section>
+</main><script src="game.js"></script></body></html>
